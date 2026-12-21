@@ -47,6 +47,10 @@ git clone https://github.com/nithishkumar215/nithish-portfolio.git
 
 4. Run `index.html` using Live Server.
 
+## My Self
+1. I am a professional body builder.
+2. Watermelon star is my inspiration
+
 ## 🌐 Live Demo
 
 [Visit My Portfolio](https://nithishkumar215.github.io/nithish-portfolio/)
