@@ -1,16 +1,63 @@
-## Hi there 👋
+# 👨‍💻 Nithish Kumar | Personal Portfolio
 
-<!--
-**nithishkumar215/nithishkumar215** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my personal portfolio! This website showcases my technical skills, projects, interests, and journey in the world of technology.
 
-Here are some ideas to get you started:
+## 🚀 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am a passionate technology enthusiast interested in Artificial Intelligence, Machine Learning, Python, Web Development, and emerging technologies.
+
+I enjoy exploring new ideas, building innovative projects, solving real-world problems, and continuously improving my technical skills.
+
+## 🛠️ Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+
+## ✨ Features
+
+- Modern and responsive design
+- Dark-themed user interface
+- Purple and cyan gradient effects
+- Smooth animations and transitions
+- Clean and interactive layout
+- Sections for skills, projects, and personal introduction
+
+## 📂 Project Structure
+
+```text
+nithish-portfolio/
+│
+├── index.html
+├── style.css
+└── script.js
+```
+
+## 💻 How to Run Locally
+
+1. Clone this repository:
+
+```bash
+git clone https://github.com/nithishkumar215/nithish-portfolio.git
+```
+
+2. Open the project folder.
+
+3. Open it in Visual Studio Code.
+
+4. Run `index.html` using Live Server.
+
+## 🌐 Live Demo
+
+[Visit My Portfolio](https://nithishkumar215.github.io/nithish-portfolio/)
+
+## 📫 Connect With Me
+
+- **GitHub:** https://github.com/nithishkumar215
+- **LinkedIn:** [Add your LinkedIn profile URL here](https://www.linkedin.com/in/nithish-kumar-57a21b377/).
+
+---
+
+⭐ If you like my portfolio, feel free to explore my repositories!
+
+**Designed and developed by Nithish Kumar.**
